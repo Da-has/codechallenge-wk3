@@ -1,0 +1,136 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #1a1a1f;
+  color: #e6e6e6;
+}
+
+header {
+  background: #1f6feb;
+  color: #fff;
+  padding: 16px;
+  text-align: left;
+}
+
+header h1 {
+  font-family: "Bebas Neue", Impact, "Segoe UI", sans-serif;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin: 0 0 0.3rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #ffd700;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+}
+
+main {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 40%;
+  max-width: 350px;
+  background: #2b2b33;
+  color: #f0f0f0;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  height: fit-content;
+}
+aside h2 {
+  color: #ffd700;
+}
+#films {
+  background: #3a3a45;
+  color: #f0f0f0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.film-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.film-item:hover {
+  background: #4a4a55;
+}
+
+.film-item .delete-btn {
+  margin-left: 8px;
+  background: none;
+  border: none;
+  color: #9281df;
+  cursor: pointer;
+}
+
+.sold-out.film-item {
+  background: #333;
+  color: #aaa;
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+#film-details {
+  flex: 1;
+  background: #2b2b33;
+  color: #f0f0f0;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+  max-width: 600px;
+}
+
+#poster {
+  display: block;
+  width: 60%;
+  max-width: 400px;
+  margin: 0 auto 16px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+
+.controls {
+  margin-top: 12px;
+}
+
+#buyBtn {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#buyBtn[disabled] {
+  background: #555;
+  color: #ccc;
+  cursor: not-allowed;
+}
